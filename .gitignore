@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+smart_grid_backup.py
+smart_grid_results_20261129_124233_469452/

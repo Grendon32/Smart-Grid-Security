@@ -1,0 +1,12 @@
+UTC time: 2026-11-29T18:50:11.112754+00:00
+OS: Windows-11-10.0.26300-SP0
+Machine: AMD64
+Processor: Intel64 Family 6 Model 170 Stepping 4, GenuineIntel
+Python: 3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]
+Trials per mode: 30
+Packets per mode per trial: 1000
+Normal/tampering/replay: 800/100/100
+One unrecorded warm-up per mode; cyclic mode order; same deterministic scenarios.
+Timing: HMAC generation (if enabled) plus receiver security decision.
+Includes timer and Python control-flow overhead; excludes message creation, attack simulation, network, I/O and result logging.
+Single meter; ordered delivery; no encryption or availability testing.

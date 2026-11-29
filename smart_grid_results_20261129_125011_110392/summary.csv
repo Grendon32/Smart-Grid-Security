@@ -1,0 +1,4 @@
+mode,configuration,trials,messages_per_trial,accepted_per_trial,rejected_per_trial,tampering_blocked_per_trial,replays_blocked_per_trial,normal_rejected_per_trial,tampering_detection_pct,replay_detection_pct,overall_detection_pct,mean_hmac_generation_us,mean_receiver_processing_us,mean_security_us,sd_security_us,mean_overhead_vs_baseline_us,sd_overhead_vs_baseline_us
+1,No authentication,30,1000,1000,0,0,0,0,0.0,0.0,0.0,0.0,0.06425,0.06425,0.015796349425497454,0.0,0.0
+2,HMAC-SHA256,30,1000,900,100,100,0,0,100.0,0.0,50.0,2.2965066666666667,2.49431,4.790816666666666,1.6018352444625195,4.726566666666667,1.6015888926061959
+3,HMAC + replay protection,30,1000,800,200,100,100,0,100.0,100.0,100.0,2.163143333333333,2.501326666666667,4.66447,0.7336158903583038,4.60022,0.73591791914869
